@@ -9,8 +9,8 @@ export function About() {
         <div className="max-w-3xl">
           <p className="text-base leading-relaxed text-navy-700/90 dark:text-mist-200/85">
             I&apos;m {profile.name}, a Full Stack Developer and engineering student experienced in
-            frontend and backend development with the MERN Stack and Django, and currently
-            training in Full Stack .NET development. I build responsive web applications,
+            frontend and backend development with the MERN Stack, Django, and .NET. I build
+            responsive web applications,
             RESTful APIs, authentication flows, and integrations backed by relational and NoSQL
             database design.
           </p>

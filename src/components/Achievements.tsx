@@ -1,7 +1,7 @@
 import { SectionHeading } from './SectionHeading'
 
 const certifications = [
-  { title: 'Full Stack .NET Web Development — DEPI', period: 'July 2026 – February 2027' },
+  { title: 'Full Stack .NET Web Development — DEPI', period: 'July 2026 – December 2026' },
   { title: 'AI for You — Oracle University', period: 'August 2026' },
   { title: 'Forward Learners — McKinsey.org', period: 'June 2026' },
   { title: 'Digital Forensics — Mahara-Tech / MCIT', period: 'August 2025' },
